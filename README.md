@@ -90,4 +90,4 @@ You can deploy this bot using:
 
 ## 👑 Author
 
-TheActor
+TheActorX2
